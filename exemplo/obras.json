@@ -1,0 +1,55 @@
+{
+  "creator": "Lia Prado (fictional)",
+  "works": [
+    {
+      "title": "Maré Baixa — photo series",
+      "type": "photography",
+      "year": 2024,
+      "license": "cc-by",
+      "collaborators": 0,
+      "collaboration_agreement": true,
+      "published": true,
+      "license_notice": true
+    },
+    {
+      "title": "Guia de Plantas do Bairro",
+      "type": "text",
+      "year": 2025,
+      "license": "cc-by-sa",
+      "collaborators": 2,
+      "collaboration_agreement": true,
+      "published": true,
+      "license_notice": true
+    },
+    {
+      "title": "Single: Rua de Vidro",
+      "type": "music",
+      "year": 2026,
+      "license": "all-rights-reserved",
+      "collaborators": 1,
+      "collaboration_agreement": false,
+      "published": true,
+      "license_notice": true
+    },
+    {
+      "title": "Ilustrações do Caderno Azul",
+      "type": "illustration",
+      "year": 2023,
+      "license": "cc-by-nc",
+      "collaborators": 0,
+      "collaboration_agreement": true,
+      "published": true,
+      "license_notice": false
+    },
+    {
+      "title": "Protótipo de jogo — Maré",
+      "type": "software",
+      "year": 2026,
+      "license": "",
+      "collaborators": 3,
+      "collaboration_agreement": false,
+      "published": false,
+      "license_notice": false
+    }
+  ]
+}
